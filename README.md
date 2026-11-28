@@ -185,7 +185,7 @@ Use [GitHub Issues](https://github.com/builderz-labs/marketing-dashboard/issues)
 
 ## Built by Builderz
 
-[Builderz](https://builderz.dev) builds agent infrastructure, trading systems, and Solana applications.
+[Builderz](https://builderz.dev) is a Solana and AI engineering studio. This repository is public software from the [Builderz Labs](https://github.com/builderz-labs) organization.
 
 Maintained by [Nyk](https://nyk.dev). [Sponsor ongoing open-source maintenance](https://github.com/sponsors/0xNyk) or follow [@nykdotdev](https://x.com/nykdotdev).
 
