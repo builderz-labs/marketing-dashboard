@@ -7,7 +7,11 @@ onlyBuiltDependencies:
 # Selectors target the patched versions for the open Dependabot alerts.
 overrides:
   minimatch: 11.0.24
-  glob: 13.0.7
+  # glob 13.0.7 fixed GHSA for <13.0.7 but is itself in >=13.0.5 <=14.0.5 (GHSA-qxr8-q827-836c).
+  glob: 14.0.6
+  # Dev-only transitive deps flagged by pnpm audit (eslint toolchain).
+  zod@4: 4.6.7
+  ajv@6: 6.15.1
   semver@6: 6.3.2
   semver@7: 7.8.6
   '@babel/core@<7.29.6': ^7.29.6
