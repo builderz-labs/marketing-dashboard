@@ -37,6 +37,12 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  // Liveness probe: returns only { ok: true } and must be reachable without a session.
+  // Exact match only, so /api/health/ga stays behind authentication.
+  if (pathname === '/api/health' && (request.method === 'GET' || request.method === 'HEAD')) {
+    return NextResponse.next();
+  }
+
   const sessionToken = request.cookies.get(SESSION_COOKIE)?.value;
   const apiKey = request.headers.get('x-api-key');
 
