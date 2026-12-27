@@ -38,7 +38,7 @@ The dashboard is operator-led. Approval, pause, writeback, and host-access contr
 
 ### Requirements
 
-- Node.js 20
+- Node.js 22 or 24 (Node.js 20 reached end of life on 2026-04-30)
 - pnpm 10
 - A local machine or private host that can persist SQLite state
 
